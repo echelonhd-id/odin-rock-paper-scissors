@@ -7,7 +7,20 @@
 </head>
 <body>
     <script>
-        
+        function getComputerChoice () {
+            let number = Math.random();
+            if (number <= 0.3333333) {
+                return "Rock"
+            } else if (number > 0.333333 && number <= 0.66666) {
+                return "Scissors"
+            } else {
+                return "Paper"
+            }
+
+        }
+
+        console.log(getComputerChoice());
+
     </script>
 </body>
 </html>
