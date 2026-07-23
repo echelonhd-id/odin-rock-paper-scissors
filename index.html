@@ -10,11 +10,11 @@
         function getComputerChoice () {
             let number = Math.random();
             if (number <= 0.3333333) {
-                return "Rock"
+                return "rock"
             } else if (number > 0.333333 && number <= 0.66666) {
-                return "Paper"
+                return "paper"
             } else {
-                return "Scissors"
+                return "scissors"
             }
 
         }
@@ -23,13 +23,42 @@
 
         function getHumanChoice(){
             let choice = prompt("Enter your play:");
-            console.log(choice);
             choice = choice.toLowerCase();
-            console.log(choice);
             return choice;
         }
 
-        getHumanChoice();
+        console.log(getHumanChoice());
+
+        let humanScore = 0;
+        let computerScore = 0;
+
+        function playRound (humanChoice, computerChoice) {
+            if (humanChoice === computerChoice) {
+                console.log("It's a draw!");
+
+            } else if (humanChoice === "rock" && computerChoice == "paper") {
+                console.log("You lose! Paper beats Rock.");
+
+            } else if (humanChoice === "paper" && computerChoice == "scissors") {
+                console.log("You lose! Scissors beats Paper.");
+
+            } else if (humanChoice === "scissors" && computerChoice == "rock") {
+                console.log("You lose! Rock beats Scissors.")
+
+            } else if (humanChoice === "scissors" && computerChoice == "paper") {
+                console.log("You win! Scissors beats Paper.")
+
+            } else if (humanChoice === "paper" && computerChoice == "rock") {
+                console.log("You win! Paper beats Rock.")
+
+            } else {
+                console.log("you win! Rock beats Scissors.")
+            }
+        }
+
+
+
+
     </script>    
 </body>
 </html>
