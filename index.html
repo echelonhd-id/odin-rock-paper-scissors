@@ -75,6 +75,14 @@
                 console.log("Computer score: " + computerScore);
             }
 
+            if (humanScore > computerScore) {
+                console.log("You win!");
+            } else if (humanScore < computerScore) {
+                console.log("You lose!");
+            } else {
+                console.log("It's a draw!")
+            }
+
         }
 
         playGame();
